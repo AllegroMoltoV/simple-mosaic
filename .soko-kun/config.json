@@ -1,1 +1,10 @@
-{"name": "シンプルモザイク / Simple Mosaic", "os": ["windows", "linux"]}
+{
+  "name": "シンプルモザイク / Simple Mosaic",
+  "os": [
+    "windows",
+    "linux"
+  ],
+  "paidFeatures": false,
+  "paidServices": [],
+  "restrictedAssets": false
+}
